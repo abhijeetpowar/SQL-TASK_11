@@ -1,0 +1,64 @@
+Q1
+SELECT * FROM students
+WHERE marks 
+BETWEEN 70 AND 90;
+
+
+Q2
+SELECT * FROM students
+WHERE marks 
+NOT BETWEEN 70 AND 90;
+
+
+Q3
+SELECT * FROM students
+WHERE marks 
+BETWEEN 85 AND 90;
+
+
+Q4
+SELECT * FROM BOOKS
+WHERE TITTLE
+BETWEEN ""A"" AND ""M"";
+
+
+Q5
+SELECT * FROM Attendance
+WHERE attendance_ON
+ 
+BETWEEN ""2024-01-01"" AND ""2024-12-31"";
+
+
+Q6
+SELECT * FROM students
+WHERE name LIKE 'R%'
+ BETWEEN 70 AND 90;
+
+
+Q7
+SELECT * FROM Students
+WHERE marks
+	BETWEEN 70 AND 90 AND ID>2;
+
+
+Q8
+INSERT INTO STUDENTS VALUES
+(6,""ABHI"",70),
+(7,""NAGESH"",90);
+
+SELECT * FROM students
+WHERE marks
+ BETWEEN 70 AND 90;
+
+
+
+
+Q9
+SELECT * FROM students
+WHERE ID
+ BETWEEN 2 AND 4;
+
+Q10
+SELECT * FROM students
+WHERE CITY=""DELHI""
+ NOT BETWEEN 60 AND 85;
